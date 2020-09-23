@@ -1,1 +1,1 @@
-Welcome to the jmyapi wiki!
+Use the _Pages_ navigator to find topics.
