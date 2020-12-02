@@ -3,7 +3,7 @@
 ## Publishing Releases to Bintray
 To publish a new release to the Bintray artifact repository:
 
-1. Ensure you have a gradle.properties file in your ~/.gradle directory with the following values:
+1. Ensure you have a **~/.gradle/gradle.properties** file in your home directory with the following values:
 
 ```
 bintrayUser=<user>
