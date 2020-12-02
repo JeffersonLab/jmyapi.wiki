@@ -10,7 +10,7 @@ bintrayUser=<user>
 bintrayApiKey=<password>
 ```
 
-2. Update the version number in the build.gradle file and commit and push to GitHub:
+2. Update the version number in the **build.gradle** file and commit and push to GitHub:
 
 3. Execute:
 ```
