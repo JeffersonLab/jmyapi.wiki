@@ -7,7 +7,7 @@ Connect to mysql with
 mysql -u myapi -p -A archive
 ```
 
-Dump some data from table_1 with
+Dump all data from table_1 on Aug. 12 2019 with
 ```
-mysqldump  -t -u myapi -p archive table_1 --single-transaction --compact --where="time = 321923626485356199";
+mysqldump  -t -u myapi -p archive table_1 --single-transaction --compact --where="time between 420257825449574400 and 420281018272972800" > /tmp/dump.sql
 ```
