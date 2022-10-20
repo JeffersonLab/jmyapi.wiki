@@ -6,3 +6,8 @@ Connect to mysql with
 ```
 mysql -u myapi -p -A archive
 ```
+
+Dump some data from table_1 with
+```
+mysqldump  -t -u myapi -p archive table_1 --single-transaction --compact --where="time = 321923626485356199";
+```
