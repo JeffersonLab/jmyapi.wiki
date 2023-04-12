@@ -1,6 +1,6 @@
-
- - [How to create a new release](https://gist.github.com/slominskir/5fcd5cf84182bf1542c07cbca953904a)
- - [Internal jlab.org Intranet MYAPI DOCS](http://devweb.acc.jlab.org/controls_web/certified/myapi/)
+---
+ - [MariaDB Notes]()
+---
 
 ## MariaDB Notes
 Connect to mysql with
@@ -17,3 +17,7 @@ mysqldump  -t -u myapi -p archive table_1 --single-transaction --compact --where
 JLab deployments.properties can be found at:
 
 You can use a Tomcat context.xml to define JNDI DataSources.   See myquery docker example [context.xml](https://github.com/JeffersonLab/myquery/blob/main/docker/myquery/conf/context.xml).
+
+## See Also
+ - [How to create a new release](https://gist.github.com/slominskir/5fcd5cf84182bf1542c07cbca953904a)
+ - [Internal jlab.org Intranet MYAPI DOCS](http://devweb.acc.jlab.org/controls_web/certified/myapi/)
