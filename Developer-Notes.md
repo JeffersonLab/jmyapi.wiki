@@ -15,4 +15,4 @@ mysqldump  -t -u myapi -p archive table_1 --single-transaction --compact --where
 ## DataSource Notes
 JLab deployments.properties can be found at:
 
-You can use a Tomcat context.xml to define JNDI DataSources.   Example:
+You can use a Tomcat context.xml to define JNDI DataSources.   See myquery docker example [context.xml](https://github.com/JeffersonLab/myquery/blob/main/docker/myquery/conf/context.xml).
