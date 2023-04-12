@@ -5,7 +5,7 @@
 ---
 
 ## MariaDB Notes
-Connect to mysql with
+Connect to MariaDB with
 ```
 mysql -u myapi -p -A archive
 ```
